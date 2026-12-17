@@ -12,7 +12,7 @@
   - SlimePerson
   - Vox
   # <Trauma>
-  #- Vulpkanin
+  - Vulpkanin # Dumont
   - IPC
   - Plasmaman
   - Decapoid
@@ -58,8 +58,8 @@
   name: species-name-vox
   text: "/ServerInfo/Guidebook/Mobs/Vox.xml"
 
-# Trauma
-#- type: guideEntry
-#  id: Vulpkanin
-#  name: species-name-vulpkanin
-#  text: "/ServerInfo/Guidebook/Mobs/Vulpkanin.xml"
+# Dumont
+- type: guideEntry
+  id: Vulpkanin
+  name: species-name-vulpkanin
+  text: "/ServerInfo/Guidebook/Mobs/Vulpkanin.xml"
