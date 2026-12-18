@@ -64,6 +64,7 @@ public sealed partial class BingleSystem : EntitySystem
         component.Upgraded = true;
     }
 
+    [SubscribeLocalEvent] // Dumont
     private void OnUpgradeAction(EntityUid uid, BingleComponent component, BingleUpgradeActionEvent args)
     {
         // This is to support 1 unified way for every bingle variant to polymorph
@@ -81,6 +82,7 @@ public sealed partial class BingleSystem : EntitySystem
         });
     }
 
+    [SubscribeLocalEvent] // Dumont
     private void OnAttackAttempt(EntityUid uid, BingleComponent component, AttackAttemptEvent args)
     {
         //Prevent Friendly Bingle fire
